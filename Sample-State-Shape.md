@@ -53,7 +53,7 @@
             2: {
                 id: 3,
                 title: 'Not Good',
-                body: 'Better Call Saul is better.',
+                body: 'I stopped watching after season two.',
                 score: 1,
                 authorId: 8,
             },
