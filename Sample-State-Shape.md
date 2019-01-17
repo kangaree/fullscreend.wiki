@@ -81,7 +81,7 @@
             id: 1,
             showId: 42,
             userId: 1,
-            readStatus: 'watched'
+            watchedStatus: 'watched'
             }
         },
     },
