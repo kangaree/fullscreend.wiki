@@ -1,4 +1,4 @@
-# Sample State Shape
+## Sample State Shape
 
 ```js
 {
@@ -6,10 +6,25 @@
         users: {
             1: {
                 id: 1,
-                username: 'babyblue',
+                username: 'BabyBlue',
                 email: 'walter.white@caltech.edu'
                 }
             },
+            3: {
+                id: 3,
+                username: 'JesseP1nk',
+                }
+            },
+            4: {
+                id: 4,
+                username: 'gus',
+                }
+            },
+            8: {
+                id: 8,
+                username: 'TUCO_SALAMANCA_LIVES',
+                }
+            }
         shows: {
             42: {
                 id: 42,
@@ -56,7 +71,7 @@
             32: {
                 id: 32,
                 name: 'The Best Hour Long Dramas',
-                creatorId: 3
+                creatorId: 4
             }
         },
         listings: {
@@ -81,7 +96,7 @@
             id: 1,
             showId: 42,
             userId: 1,
-            watchedStatus: 'watched'
+            readStatus: 'watched'
             }
         },
     },
