@@ -1,4 +1,4 @@
-## State Shape
+# Sample State Shape
 
 ```js
 {
