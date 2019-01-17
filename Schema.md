@@ -72,7 +72,7 @@
 * index on `show_id`
 
 
-### `shows_users`
+### `watch_statuses`
 
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
