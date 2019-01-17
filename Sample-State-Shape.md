@@ -1,4 +1,4 @@
-## Sample State Shape
+# Sample State Shape
 
 ```js
 {
@@ -91,7 +91,7 @@
                 listId: 32
             }
         },
-        showsUsers: {
+        watchStatuses: {
         1: {
             id: 1,
             showId: 42,
