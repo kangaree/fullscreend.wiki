@@ -46,7 +46,7 @@
             2: {
                 id: 2,
                 title: 'No Spoilers',
-                body: 'This show makes me very stressed, but in a good way- like a roller coaster. It knows how to build tension.',
+                body: 'This show makes me very stressed, but in a good way- like a roller coaster. It knows how to build and release tension.',
                 score: 5,
                 authorId: 3,
             },
