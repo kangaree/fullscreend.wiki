@@ -24,7 +24,7 @@
                 id: 8,
                 username: 'TUCO_SALAMANCA_LIVES',
                 }
-            }
+            },
         shows: {
             42: {
                 id: 42,
@@ -33,7 +33,7 @@
                 genre: "DRAMA",
                 rating: 4.7,
                 service: "AMC"
-            }
+            },
         },
         reviews: {
             1: {
@@ -72,7 +72,7 @@
                 id: 32,
                 name: 'The Best Hour Long Dramas',
                 creatorId: 4
-            }
+            },
         },
         listings: {
             1: {
@@ -89,7 +89,7 @@
                 id: 23,
                 showId: 42,
                 listId: 32
-            }
+            },
         },
         watchStatuses: {
         1: {
