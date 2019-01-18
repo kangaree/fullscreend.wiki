@@ -1,4 +1,4 @@
-[Letterboxd]()
+[Fullscreend]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
