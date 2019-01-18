@@ -43,7 +43,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ListIndex`
     + `ListIndexItem`
     + `ListIndexItemComponent`
-+ `/list/:listId`
++ `/lists/:listId`
   + `ListComponent`
   + `ShowIndex`
     + `ShowIndexItem`
