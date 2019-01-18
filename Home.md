@@ -1,6 +1,6 @@
 [Fullscreend]()
 
-+ [MVP list](mvp-list)
++ [MVPs](mvps)
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
