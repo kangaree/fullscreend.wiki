@@ -1,6 +1,6 @@
 ## MVPs
 
-Fullscreend, a Letterboxd clone, allows users to log and collect tv shows.
+Fullscreend, a Letterboxd clone, allows users to review and collect tv shows.
 
 ## 1. Hosting on Heroku (Day 01)
 
