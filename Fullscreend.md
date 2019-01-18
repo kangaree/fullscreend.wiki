@@ -5,4 +5,4 @@
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
 
-- Nov '18 Cohort
+Nov '18 Cohort
