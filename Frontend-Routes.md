@@ -14,7 +14,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
 + `/create-account`
   + `CreateAccountForm`
-+ `/user/:userId`
++ `/users/:userId`
   + `ProfileComponent`
   + `ProfileReviewsIndex`
     + `ProfileReviewsIndexItem`
@@ -25,13 +25,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ReviewIndex`
     + `ReviewIndexItem`
     + `ReviewIndexItemComponent`
-+ `/review/:reviewId`
++ `/reviews/:reviewId`
   + `ReviewComponent`
 + `/shows`
   + `ShowsIndex`
     + `ShowsIndexItem`
     + `ShowsIndexItemComponent`
-+ `/show/:showId`
++ `/shows/:showId`
   + `ShowComponent`
   + `ReviewIndex`
     + `ReviewIndexItem`
