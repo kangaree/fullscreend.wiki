@@ -6,4 +6,4 @@
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
 
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+![Alt Text](https://media.giphy.com/media/Sb7WSbjHFNIL6/giphy.gif)
