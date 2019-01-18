@@ -32,4 +32,4 @@
 
 ### `watch_statuses`
 * `POST /api/watch_statuses` - add a watch status
-* `PATCH /api/watch_statuses/:id`- edit read-status
+* `PATCH /api/watch_statuses/:id`- edit watch-status
