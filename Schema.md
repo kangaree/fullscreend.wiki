@@ -19,16 +19,23 @@
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
 | `id` | integer | not null, primary key |
+| `tmdb_id` | integer | not null, indexed |
 | `title` | string | not null, indexed |
-| `year` | integer | not null, indexed |
+| `first_air_date` | date | not null, indexed |
 | `genre` | string | not null, indexed |
+| `original_language` | string | not null, indexed |
+| `poster_path` | string | not null, indexed 
+| `backdrop_path` | string | not null, indexed 
 | `rating` | integer | indexed |
-| `service` | string | not null, indexed |
+| `popularity` | integer | indexed |
+* index on `tmdb_id`
 * index on `title`
-* index on `year`
+* index on `first_air_date`
 * index on `rating`
 * index on `genre`
-* index on `service`
+* index on `original_language`
+* index on `poster_path`
+* index on `popularity`
 
 ### `reviews`
 
