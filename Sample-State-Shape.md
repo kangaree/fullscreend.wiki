@@ -28,11 +28,16 @@
     shows: {
       42: {
         id: 42,
+        tmdb_id: 1396,
         title: 'Breaking Bad',
-        year: 2008,
-        genre: "DRAMA",
-        rating: 4.7,
-        service: "AMC"
+        first-air-date: "2008-01-20",
+        genre: "Drama",
+        original_language: "en",
+        poster_path: "https://image.tmdb.org/t/p/original/1yeVJox3rjo2jBKrrihIMj7uoS9.jpg",
+        backdrop_path: "https://image.tmdb.org/t/p/original/eSzpy96DwBujGFj0xMbXBcGcfxX.jpg",
+        overview: "When Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
+        rating: 4.2,
+        popularity: 77.376,
       },
     },
     reviews: {
