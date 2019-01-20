@@ -26,6 +26,7 @@
 | `original_language` | string | not null, indexed |
 | `poster_path` | string | not null, indexed 
 | `backdrop_path` | string | not null, indexed 
+| `overview` | string | not null, indexed 
 | `rating` | integer | indexed |
 | `popularity` | integer | indexed |
 * index on `tmdb_id`
@@ -34,7 +35,6 @@
 * index on `rating`
 * index on `genre`
 * index on `original_language`
-* index on `poster_path`
 * index on `popularity`
 
 ### `reviews`
