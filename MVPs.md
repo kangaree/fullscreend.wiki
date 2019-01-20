@@ -12,7 +12,7 @@ Fullscreend, a Letterboxd clone, allows users to review and collect tv shows.
 
 ## 3. Shows (2 days)
 * Anyone can view a show or lists of shows
-* Use TheTVDB API v2 for seed data
+* Use TMDb API for seed data
 * Adequate styling (heavy use of posters) and search and filter functionality
 
 ## 5. Reviews (2 days)
@@ -26,7 +26,6 @@ Fullscreend, a Letterboxd clone, allows users to review and collect tv shows.
 * Anyone can view lists
 * Logged in users can add shows to and create lists
 * Creator can edit or delete list
-* Seed with lists: 90s Nicktoons, Telenovelas, Game Shows, HBO, etc.
 
 ## 6. Watched Status (1 day)
 * Logged in user can set a watched status (watched, want to watch, currently watching) for a show
