@@ -1,4 +1,4 @@
-## TMDb's 100 Highest Rated Shows
+## TMDb 100 Highest Rated Shows
 
 ```js
 {
