@@ -6,7 +6,7 @@
 | ----------- | ----------- | ----------|
 | `id` | integer | not null, primary key |
 | `username` | string | not null, indexed, unique |
-| `email` | string | not null, indexed, unique |
+| `email` | string | indexed, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
 * index on `session_token, unique: true`
@@ -24,9 +24,9 @@
 | `first_air_date` | date | not null, indexed |
 | `genre` | string | not null, indexed |
 | `original_language` | string | not null, indexed |
-| `poster_path` | string | not null, indexed 
-| `backdrop_path` | string | not null, indexed 
-| `overview` | string | not null, indexed 
+| `poster_path` | string | not null, indexed |
+| `backdrop_path` | string | not null, indexed | 
+| `overview` | string | not null, indexed |
 | `rating` | integer | indexed |
 | `popularity` | integer | indexed |
 * index on `tmdb_id`
@@ -59,10 +59,10 @@
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
 | `id` | integer | not null, primary key |
-| `name` | string | not null, indexed |
+| `title` | string | not null, indexed |
 | `creator_id` | integer | not null, indexed, foreign key |
 * `creator_id` references `id` in `users` table
-* index on `[name, creator_id], unique: true`
+* index on `[title, creator_id], unique: true`
 * index on `creator_id`
 
 
