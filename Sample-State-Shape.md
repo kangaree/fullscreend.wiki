@@ -7,22 +7,33 @@
       1: {
         id: 1,
         username: 'BabyBlue',
-        email: 'walter.white@caltech.edu'
+        email: 'walter.white@caltech.edu',
+        reviews: [1, 5, 8],
+        lists: [1, 2],
+        watched_shows: [1, 5, 8, 24, 39, 69],
+        watching_shows: [50],
+        want_to_watch_shows: [38],
+        }
+      },
+      2: {
+        id: 2,
+        username: 'donDraper1960',
+        reviews: [],
+        lists: [5, 10],
         }
       },
       3: {
         id: 3,
-        username: 'JesseP1nk',
+        username: 'WinterisComing',
+        reviews: [10],
+        lists: [],
         }
       },
       4: {
         id: 4,
-        username: 'gus',
-        }
-      },
-      8: {
-        id: 8,
         username: 'TUCO_SALAMANCA_LIVES',
+        reviews: [10],
+        lists: [11, 14, 20],
         }
       },
     shows: {
@@ -47,6 +58,7 @@
         body: 'I can understand the criticisms- it is not graceful or intense like some of the best eps, there were no huge surprises, and maybe more damning, Walt "won". But it worked for me.',
         score: 4,
         authorId: 1,
+        showId: 42,
       },
       2: {
         id: 2,
@@ -54,55 +66,35 @@
         body: 'This show makes me very stressed, but in a good way- like a roller coaster. It knows how to build and release tension.',
         score: 5,
         authorId: 3,
+        showId: 42,
       },
-      2: {
-        id: 3,
+      10: {
+        id: 10,
         title: 'Not Good',
         body: 'I stopped watching after season two.',
         score: 1,
         authorId: 8,
+        showId: 42,
       },
     lists: {
       1: {
         id: 1,
         name: 'Top Ten',
-        creatorId: 1
+        creatorId: 1,
+        shows: [1, 5, 42, 8, 99, 24, 7, 25, 13, 10],
         },
       10: {
         id: 10,
-        name: 'Good Dramas',
-        creatorId: 3
+        name: 'Two Great Shows',
+        creatorId: 3,
+        shows: [42, 23],
       },
       32: {
         id: 32,
         name: 'The Best Hour Long Dramas',
-        creatorId: 4
+        creatorId: 4,
+        shows: [1, 5, 42, 8, 35, 24, 69, 25, 13, 10],
       },
-    },
-    listings: {
-      1: {
-        id: 1,
-        showId: 42,
-        listId: 1
-        },
-      4: {
-        id: 4,
-        showId: 42,
-        listId: 10
-      },
-      23: {
-        id: 23,
-        showId: 42,
-        listId: 32
-      },
-    },
-    watchStatuses: {
-    1: {
-      id: 1,
-      showId: 42,
-      userId: 1,
-      readStatus: 'watched'
-      }
     },
   },
   ui: {
