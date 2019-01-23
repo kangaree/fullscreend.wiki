@@ -7,7 +7,6 @@
       1: {
         id: 1,
         username: 'BabyBlue',
-        email: 'walter.white@caltech.edu',
         reviewIds: [1, 5, 8],
         listIds: [1, 2],
         watched_showIds: [1, 5, 8, 24, 39, 69],
