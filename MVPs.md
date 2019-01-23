@@ -4,9 +4,8 @@ Fullscreend, a Letterboxd clone, allows users to review and collect tv shows.
 
 ## 1. Hosting on Heroku (Day 01)
 
-## 2. New account creation, login, and guest/demo login (2 days)
+## 2. New account creation, login (2 days)
 * Users can sign up, login, and logout
-* Users can use a demo login to try the site
 * Users can't use certain features without logging in (review, add to lists)
 * Users do not have to be logged in to see the shows index
 
