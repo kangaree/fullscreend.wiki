@@ -4,17 +4,17 @@ Fullscreend, a Letterboxd clone, allows users to review and collect tv shows.
 
 ## 1. Hosting on Heroku (Day 01)
 
-## 2. New account creation, login (3 days)
+## 2. New account creation, login (4 days)
 * Users can sign up, login, and logout
 * Users can't use certain features without logging in (review, add to lists)
 * Users do not have to be logged in to see the shows index
 
-## 3. Shows (2 days)
+## 3. Shows (1 day, 1/2 weekend)
 * Anyone can view a show or lists of shows
 * Use TMDb API for seed data
 * Adequate styling (heavy use of posters) and search and filter functionality
 
-## 5. Reviews (1 weekend, 1 day)
+## 5. Reviews (1/2 weekend, 1 day)
 * Anyone can view reviews
 * Logged in users can post a review of any show
 * The reviews for each show are displayed on that show's show page
