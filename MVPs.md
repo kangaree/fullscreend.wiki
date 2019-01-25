@@ -9,7 +9,7 @@ Fullscreend, a Letterboxd clone, allows users to review and collect tv shows.
 * Users can't use certain features without logging in (review, add to lists)
 * Users do not have to be logged in to see the shows index
 
-## 3. Shows (1 day, one weekend)
+## 3. Shows (1 day, 1 weekend)
 * Anyone can view a show or lists of shows
 * Use TMDb API for seed data
 * Adequate styling (heavy use of posters) and search and filter functionality
