@@ -42,13 +42,15 @@
 | Column name | datatype | details |
 | ----------- | ----------- | ----------|
 | `id` | integer | not null, primary key |
-| `title` | string | not null |
-| `body` | text | not null |
-| `score` | integer | indexed |
-| `author_id` | integer | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
 | `show_id` | integer | not null, indexed, foreign key |
+| `date_watched` | date | indexed |
+| `season_progress` | string | indexed |
+| `body` | text |  |
+| `score` | integer | indexed |
+| `like` | boolean | indexed |
+* `user_id` references `id` in `users` table
 * `show_id` references `id` in `shows` table
-* `author_id` references `id` in `users` table
 * index on `score`
 * index on `[author_id, show_id], unique: true`
 * index on `show_id`
