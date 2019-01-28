@@ -46,7 +46,7 @@
 | `show_id` | integer | not null, indexed, foreign key |
 | `date_watched` | date | indexed |
 | `season_progress` | string | indexed |
-| `body` | text |  |
+| `body` | text | indexed |
 | `score` | integer | indexed |
 | `like` | boolean | indexed |
 * `user_id` references `id` in `users` table
