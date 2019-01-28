@@ -51,9 +51,12 @@
 | `like` | boolean | indexed |
 * `user_id` references `id` in `users` table
 * `show_id` references `id` in `shows` table
+* index on `date_watched`
 * index on `score`
+* index on `season_progress`
+* index on `body`
+* index on `like`
 * index on `[author_id, show_id], unique: true`
-* index on `show_id`
 
 
 ### `lists`
